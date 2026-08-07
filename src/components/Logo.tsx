@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import crane5Logo from "@/assets/crane5-logo.png.asset.json";
+import crane5Logo from "@/assets/1000019727.png";
 
 export function Crane5Mark({ className }: { className?: string }) {
   return (
